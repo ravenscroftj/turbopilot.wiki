@@ -25,6 +25,8 @@ python convert-codegen-to-ggml.py ./codegen-6B-multi-gptj 0
 
 ## Quantize the Model
 
+You will need to build the C++ project and `make codegen-quantize` then you can run the following:
+
 ```bash
-./bin/codegen-quantize ./codegen-6B-multi-gptj/ggml-model-f32.bin ./codegen-6B-multi-gptj/ggml-model-quant.bin 2
+./ggml/build/bin/codegen-quantize ./codegen-6B-multi-gptj/ggml-model-f32.bin ./codegen-6B-multi-gptj/ggml-model-quant.bin 2
 ```
