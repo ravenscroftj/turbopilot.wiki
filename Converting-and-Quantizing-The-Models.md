@@ -23,6 +23,8 @@ The `convert-codegen-to-ggml.py` requires Python 3 - I used `3.10`. Install the 
 python convert-codegen-to-ggml.py ./codegen-6B-multi-gptj 0
 ```
 
+Note: You may find in some cases that the system does not automatically load sharded models (the ones that have multiple `pytorch_model-x-of-y.bin` files). You can use the script described in #12 to pre-combine the model into a single.bin file before running the conversion script.
+
 ## Quantize the Model
 
 You will need to build the C++ project and `make codegen-quantize` then you can run the following:
