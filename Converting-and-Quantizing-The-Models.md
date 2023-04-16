@@ -23,7 +23,7 @@ The `convert-codegen-to-ggml.py` requires Python 3 - I used `3.10`. Install the 
 python convert-codegen-to-ggml.py ./codegen-6B-multi-gptj 0
 ```
 
-Note: You may find in some cases that the system does not automatically load sharded models (the ones that have multiple `pytorch_model-x-of-y.bin` files). You can use the script described in #12 to pre-combine the model into a single.bin file before running the conversion script.
+**Note:** You may find in some cases that the system does not automatically load sharded models (the ones that have multiple `pytorch_model-x-of-y.bin` files). You can use the script described [here](https://github.com/ravenscroftj/turbopilot/issues/12#issuecomment-1510250034) to pre-combine the model into a single.bin file before running the conversion script.
 
 ## Quantize the Model
 
